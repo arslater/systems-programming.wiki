@@ -14,3 +14,15 @@
 
 ## My Approach ##
  Considering that an expression tree takes the form: ![Binary Expression Tree](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/expression-tree.png)
+Then the root node of the tree will contain the operator while it's children are the operands. This can also help with ordering. 
+
+### Project Structure ###
+A binary tree needs to be constructed for the assignment. This means that there's going to have to be a Node struct and struct pointers to contain the data structure. 
+
+The structs, themselves, should have 4 properties:
+* data (will either be an operand or operator)
+* parent (pointer to parent node)
+* leftChild (pointer to left child)
+* rightChild (pointer to right child)
+ 
+
